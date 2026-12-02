@@ -12,7 +12,7 @@ Estudante de **Engenharia da Computação** atuando na arquitetura, migração e
 
 <h3>Connect with me:</h3>
 <p align="left">
-  <a href="https://www.linkedin.com/in/lucas-vale-queiroz-2b8168276/" target="_blank">
+  <a href="https://www.linkedin.com/in/lucas-vale-queiroz/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   <a href="mailto:lucasvale2004@gmail.com">
