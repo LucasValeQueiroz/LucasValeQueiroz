@@ -77,6 +77,20 @@ Estudante de **Engenharia da Computação** atuando na arquitetura, migração e
 <br>
 
 <p align="center">
+  <a href="https://lucasvalequeiroz.github.io/lumarush-3d/" target="_blank">
+    <img src="https://raw.githubusercontent.com/LucasValeQueiroz/lumarush-3d/main/assets/previews/gameplay-1p.png" alt="LumaRush 3D — Jogo Arcade 3D de Corrida no Navegador" width="680" />
+  </a>
+</p>
+
+<p align="center">
+  <strong><a href="https://github.com/LucasValeQueiroz/lumarush-3d">🏎️ LumaRush 3D</a></strong> — Jogo arcade 3D de corrida open-source no navegador (<strong>Three.js / WebGL</strong>) inspirado em Pixar &amp; Forza, com <strong>modo Split-Screen local para 2 jogadores</strong>, <strong>Nitro Takedowns estilo Asphalt</strong>, Drift + Mini-Turbo, céu físico Rayleigh, asfalto PBR, grama 3D volumétrica (até 36k lâminas), controles touch mobile e <strong>PWA instalável offline</strong> — <strong>24/24 testes <code>node --test</code></strong>.<br>
+  <a href="https://lucasvalequeiroz.github.io/lumarush-3d/">🏎️ Jogar ao vivo</a> •
+  <a href="https://github.com/LucasValeQueiroz/lumarush-3d">💻 Código-fonte</a>
+</p>
+
+<br>
+
+<p align="center">
   <a href="https://lucasvalequeiroz.github.io/github-achievements-tracker/" target="_blank">
     <img src="https://lucasvalequeiroz.github.io/github-achievements-tracker/assets/og-preview.png" alt="GitHub Achievements Tracker Preview" width="680" />
   </a>
@@ -109,6 +123,7 @@ Estudante de **Engenharia da Computação** atuando na arquitetura, migração e
 | Projeto | Stack | Descrição |
 | :--- | :--- | :--- |
 | 🚀 **[astrobit](https://github.com/LucasValeQueiroz/astrobit)** | Vanilla ES Modules, Canvas 2D, Web Audio API, `node --test` | Jogo educativo espacial com interpretador AST puro, transpiler JS/Python ao vivo, 7 mundos / 42 fases provadas com `3★`, cinema orbital 3D, **`🧪 Lab AAA`** (7 simuladores 60fps + FPS Profiler + Quizzes), Missão Diária, 13 Medalhas, trilha sonora procedural e oficina por URL (`60/60` testes). |
+| 🏎️ **[lumarush-3d](https://github.com/LucasValeQueiroz/lumarush-3d)** | Three.js, WebGL, ES Modules, PWA, `node --test` | Jogo arcade 3D de corrida no navegador com **Split-Screen 2 jogadores**, Nitro Takedowns, Drift + Mini-Turbo, céu Rayleigh, asfalto PBR, grama 3D volumétrica, controles mobile e PWA offline (`24/24` testes). |
 | 🤖 **[desafio_tecnico_ai_eng_artefact](https://github.com/LucasValeQueiroz/desafio_tecnico_ai_eng_artefact)** | Python, FastAPI, Gemini/OpenAI/Claude, Pytest | Agente de IA com **guardrails determinísticos** (o modelo conversa, o Python decide o que é verdade) — **47/47 cenários aprovados** em evals sem vazamento ou manipulação. |
 | 🏢 **[meta-omnichannel-saas](https://github.com/LucasValeQueiroz/meta-omnichannel-saas)** | NestJS, Fastify, Next.js, PostgreSQL (RLS), RabbitMQ | Plataforma SaaS monorepo para gestão omnichannel no ecossistema Meta (WhatsApp, Instagram e Facebook). |
 | 💬 **[luma-wpp-sidecar](https://github.com/LucasValeQueiroz/luma-wpp-sidecar)** | Node.js, Express, Baileys, Meta Embedded Signup v4, MongoDB | Microserviço de automação WhatsApp/CRM com filas resilientes, testes automatizados com dublês e fail-safe de segurança. |
