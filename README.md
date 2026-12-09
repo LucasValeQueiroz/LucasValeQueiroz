@@ -83,7 +83,7 @@ Estudante de **Engenharia da Computação** atuando na arquitetura, migração e
 </p>
 
 <p align="center">
-  <strong><a href="https://github.com/LucasValeQueiroz/lumarush-3d">🏎️ LumaRush 3D</a></strong> — Jogo arcade 3D de corrida open-source no navegador (<strong>Three.js / WebGL</strong>) inspirado em Pixar &amp; Forza, com <strong>modo Split-Screen local para 2 jogadores</strong>, <strong>Nitro Takedowns estilo Asphalt</strong>, Drift + Mini-Turbo, céu físico Rayleigh, asfalto PBR, grama 3D volumétrica (até 36k lâminas), controles touch mobile e <strong>PWA instalável offline</strong> — <strong>24/24 testes <code>node --test</code></strong>.<br>
+  <strong><a href="https://github.com/LucasValeQueiroz/lumarush-3d">🏎️ LumaRush 3D</a></strong> — Jogo arcade 3D de corrida open-source no navegador (<strong>Three.js / WebGL</strong>) inspirado em Pixar &amp; Forza, com <strong>modo Split-Screen local para 2 jogadores</strong>, <strong>Nitro Takedowns estilo Asphalt</strong>, Drift + Mini-Turbo, física de guardrail/off-road com suspensão e spray nas 4 rodas, céu físico Rayleigh, asfalto PBR, grama 3D volumétrica, controles touch mobile e <strong>PWA instalável offline</strong> (testes automatizados <code>node --test</code>).<br>
   <a href="https://lucasvalequeiroz.github.io/lumarush-3d/">🏎️ Jogar ao vivo</a> •
   <a href="https://github.com/LucasValeQueiroz/lumarush-3d">💻 Código-fonte</a>
 </p>
@@ -97,22 +97,40 @@ Estudante de **Engenharia da Computação** atuando na arquitetura, migração e
 </p>
 
 <p align="center">
-  <strong><a href="https://github.com/LucasValeQueiroz/github-achievements-tracker">🏆 github-achievements-tracker</a></strong> — Dashboard 100% client-side (zero dependências) conectado à <strong>GitHub REST API v3 + GraphQL</strong> com auto-detecção de conquistas, comparador lado a lado, calculadora de ritmo Pull Shark, histórico local, gerador de trailers <code>Co-authored-by</code>, cards PNG/SVG 1200×630 e CLI <code>Ship-PR</code> para GitHub Flow — <strong>31/31 testes <code>node --test</code></strong>.<br>
+  <strong><a href="https://github.com/LucasValeQueiroz/github-achievements-tracker">🏆 github-achievements-tracker</a></strong> — Dashboard &amp; toolkit open-source conectado à <strong>GitHub REST API v3 + GraphQL</strong> com <strong>Live SVG README Badge</strong>, auto-detecção de conquistas, comparador lado a lado, calculadora de ritmo Pull Shark, gerador de post LinkedIn/X, cards PNG/SVG 1200×630, trailers <code>Co-authored-by</code> e CLI <code>Ship-PR</code> — <strong>46/46 testes <code>node --test</code></strong>.<br>
   <a href="https://lucasvalequeiroz.github.io/github-achievements-tracker/">🌐 Demo ao vivo</a> •
   <a href="https://lucasvalequeiroz.github.io/github-achievements-tracker/docs.html">📖 Documentação</a> •
   <a href="https://github.com/LucasValeQueiroz/github-achievements-tracker">💻 Código-fonte</a>
 </p>
 
 <details open>
-  <summary><h3>🌍 Contribuições Open-Source & Comunidade</h3></summary>
+  <summary><h3>🌍 Contribuições Open-Source &amp; Comunidade (Verificadas)</h3></summary>
   <br>
 
-| Projeto | Stack / Escala | Contribuição |
-| :--- | :--- | :--- |
-| 🤖 **[elie222/rakazo](https://github.com/elie222/rakazo/pull/6003)** | TypeScript AI Agent (`~9.3k★`) | ✅ PR `#6003` **Merged** |
-| 🔐 **[simple-acme/simple-acme](https://github.com/simple-acme/simple-acme/pull/838)** | C# / .NET (`~680★`) | ✅ PR `#838` **Merged** |
-| 🌐 **[nesquena/hermes-webui](https://github.com/nesquena/hermes-webui/pull/9344)** | Python AI WebUI (`~19.6k★`) | 🟢 PR `#9344` **Open** (`greptile 5/5`, CI verde) |
-| 🧠 **[immich-app/immich](https://github.com/immich-app/immich/discussions/33669)** & comunidade | GitHub Discussions (`~120k★`+) | ✅ **4 respostas técnicas aceitas** (**Galaxy Brain**) auditadas direto no código-fonte |
+#### 🔧 Pull Requests em Projetos Open-Source Externos
+
+| Repositório | Stack / Escala | PR | Status |
+| :--- | :--- | :--- | :--- |
+| 🤖 **[elie222/rakazo](https://github.com/elie222/rakazo/pull/6003)** | TypeScript AI Agent (`11.5k★`) | [`#6003`](https://github.com/elie222/rakazo/pull/6003) — preservação de emojis no corte de mensagens | ✅ **Merged** |
+| 🔐 **[simple-acme/simple-acme](https://github.com/simple-acme/simple-acme/pull/838)** | C# / .NET ACME (`702★`) | [`#838`](https://github.com/simple-acme/simple-acme/pull/838) — fix `SocketException` IPv6 no listener TLS | ✅ **Merged** |
+| 🧩 **[storybookjs/storybook](https://github.com/storybookjs/storybook/pull/37815)** | TypeScript / Svelte (`91.9k★`) | [`#37815`](https://github.com/storybookjs/storybook/pull/37815) — filtro de tipos TS em snippets Svelte | 🟢 **Open** |
+| 🌐 **[nesquena/hermes-webui](https://github.com/nesquena/hermes-webui/pull/9344)** | Python AI WebUI (`19.7k★`) | [`#9344`](https://github.com/nesquena/hermes-webui/pull/9344) — comparação segura de paths de config | 🟢 **Open** |
+| ⚡ **[autobrr/autobrr](https://github.com/autobrr/autobrr/pull/2858)** | Go (`3.2k★`) | [`#2858`](https://github.com/autobrr/autobrr/pull/2858) — adiar download após checagem de regras do client | 🟢 **Open** |
+
+#### 🧠 GitHub Discussions — **22 Respostas Técnicas Aceitas** (*Galaxy Brain Silver `x3`*)
+
+Respostas auditadas diretamente no código-fonte e marcadas oficialmente como **Accepted Answer** em projetos como:
+**[freellmapi](https://github.com/tashfeenahmed/freellmapi/discussions/2086)** (`63.9k★`) •
+**[jdx/mise](https://github.com/jdx/mise/discussions/16286)** (`36.9k★`) •
+**[Resume-Matcher](https://github.com/srbhr/Resume-Matcher/discussions/1103)** (`29.5k★`) •
+**[renovatebot/renovate](https://github.com/renovatebot/renovate/discussions/48507)** (`23.4k★`) •
+**[solidcraft](https://github.com/tangency-labs/solidcraft/discussions/21799)** (`20.7k★`, 3 aceitas) •
+**[libracoder/kiri](https://github.com/libracoder/kiri/discussions/997)** (`17.0k★`) •
+**[juicedata/juicefs](https://github.com/juicedata/juicefs/discussions/7928)** (`14.8k★`) •
+**[apple/pkl](https://github.com/apple/pkl/discussions/2018)** (`11.6k★`) •
+**[AnalogJ/scrutiny](https://github.com/AnalogJ/scrutiny/discussions/1147)** (`8.5k★`) •
+**[apache/iotdb](https://github.com/apache/iotdb/discussions/19407)** (`6.4k★`) •
+**[autobrr](https://github.com/autobrr/autobrr/discussions/2857)** (`3.2k★`) e outros 10 repositórios.
 
 </details>
 
