@@ -8,7 +8,7 @@
   </a>
 </p>
 
-Estudante de **Engenharia da Computação** atuando na arquitetura, migração e segurança de sistemas em produção — com foco em **Google Cloud (GCP)**, **Backend Multi-tenant**, **Migração de Dados & Cloud**, **AI Engineering** e **Cybersecurity / AppSec**.
+Estudante de **Engenharia da Computação (UEMG)** e fundador da **Lumairam**. Trabalho com arquitetura, migração e segurança de sistemas em produção, com foco em **Google Cloud (GCP)**, **Backend Multi-tenant**, **Migração de Dados & Cloud**, **AI Engineering** e **Cybersecurity / AppSec**.
 
 <h3>Connect with me:</h3>
 <p align="left">
@@ -117,20 +117,20 @@ Estudante de **Engenharia da Computação** atuando na arquitetura, migração e
 | 🌐 **[nesquena/hermes-webui](https://github.com/nesquena/hermes-webui/pull/9344)** | Python AI WebUI (`19.7k★`) | [`#9344`](https://github.com/nesquena/hermes-webui/pull/9344) — comparação segura de paths de config | 🟢 **Open** |
 | ⚡ **[autobrr/autobrr](https://github.com/autobrr/autobrr/pull/2858)** | Go (`3.2k★`) | [`#2858`](https://github.com/autobrr/autobrr/pull/2858) — adiar download após checagem de regras do client | 🟢 **Open** |
 
-#### 🧠 GitHub Discussions — **22 Respostas Técnicas Aceitas** (*Galaxy Brain Silver `x3`*)
+#### 🧠 Respostas aceitas em discussões
 
-Respostas auditadas diretamente no código-fonte e marcadas oficialmente como **Accepted Answer** em projetos como:
-**[freellmapi](https://github.com/tashfeenahmed/freellmapi/discussions/2086)** (`63.9k★`) •
-**[jdx/mise](https://github.com/jdx/mise/discussions/16286)** (`36.9k★`) •
-**[Resume-Matcher](https://github.com/srbhr/Resume-Matcher/discussions/1103)** (`29.5k★`) •
-**[renovatebot/renovate](https://github.com/renovatebot/renovate/discussions/48507)** (`23.4k★`) •
-**[solidcraft](https://github.com/tangency-labs/solidcraft/discussions/21799)** (`20.7k★`, 3 aceitas) •
-**[libracoder/kiri](https://github.com/libracoder/kiri/discussions/997)** (`17.0k★`) •
-**[juicedata/juicefs](https://github.com/juicedata/juicefs/discussions/7928)** (`14.8k★`) •
-**[apple/pkl](https://github.com/apple/pkl/discussions/2018)** (`11.6k★`) •
-**[AnalogJ/scrutiny](https://github.com/AnalogJ/scrutiny/discussions/1147)** (`8.5k★`) •
-**[apache/iotdb](https://github.com/apache/iotdb/discussions/19407)** (`6.4k★`) •
-**[autobrr](https://github.com/autobrr/autobrr/discussions/2857)** (`3.2k★`) e outros 10 repositórios.
+Algumas respostas marcadas como **Accepted Answer**:
+**[freellmapi](https://github.com/tashfeenahmed/freellmapi/discussions/2086)** •
+**[jdx/mise](https://github.com/jdx/mise/discussions/16286)** •
+**[Resume-Matcher](https://github.com/srbhr/Resume-Matcher/discussions/1103)** •
+**[renovatebot/renovate](https://github.com/renovatebot/renovate/discussions/48507)** •
+**[solidcraft](https://github.com/tangency-labs/solidcraft/discussions/21799)** (3 aceitas) •
+**[libracoder/kiri](https://github.com/libracoder/kiri/discussions/997)** •
+**[juicedata/juicefs](https://github.com/juicedata/juicefs/discussions/7928)** •
+**[apple/pkl](https://github.com/apple/pkl/discussions/2018)** •
+**[AnalogJ/scrutiny](https://github.com/AnalogJ/scrutiny/discussions/1147)** •
+**[apache/iotdb](https://github.com/apache/iotdb/discussions/19407)** •
+**[autobrr](https://github.com/autobrr/autobrr/discussions/2857)** e outros.
 
 </details>
 
